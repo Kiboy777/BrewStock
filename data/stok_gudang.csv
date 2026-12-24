@@ -1,0 +1,7 @@
+sku,nama,kategori,stok,min_stok,satuan,harga_unit,rekomendasi_restock,status
+KP-001,Biji Kopi Arabika Gayo,BIJI_KOPI,4500.0,1500.0,gram,220.0,0.0,AMAN
+KP-002,Biji Kopi Robusta Temanggung,BIJI_KOPI,3000.0,1000.0,gram,110.0,0.0,AMAN
+KM-001,Cup Dingin 16oz + Lid,KEMASAN,200.0,100.0,pcs,850.0,0.0,AMAN
+KM-002,Sedotan Kertas,KEMASAN,150.0,200.0,pcs,250.0,300.0,MENIPIS
+SS-002,Sirup Gula Aren,SUSU_SIRUP,1200.0,1500.0,ml,45.0,1050.0,MENIPIS
+SS-001,Susu UHT Full Cream,SUSU_SIRUP,8000.0,4000.0,ml,22.0,0.0,AMAN
